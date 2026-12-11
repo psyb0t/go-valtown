@@ -2,6 +2,12 @@
 
 All notable changes per release. Versions follow [semver](https://semver.org).
 
+## v0.1.6, 2026-12-11
+
+- Raised the minimum Go version in `go.mod` from 1.26.11 to 1.26.12, which fixes the `net/http` issues GO-2026-7052, GO-2026-7051 and GO-2026-7049 found by govulncheck.
+- The development image uses `golang:1.26.12-trixie`, and the setup reference in the agent skill names Go 1.26.12.
+- No exported API changes.
+
 ## v0.1.5, 2026-11-20
 
 - Raised the minimum Go version in `go.mod` from 1.26.10 to 1.26.11, which fixes the `net/http` HTTP/1 server crash GO-2026-6859 found by govulncheck.
